@@ -1,0 +1,1 @@
+[Instalation](https://github.com/chubarovNick/decent_action/wiki/Instalation)
